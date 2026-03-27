@@ -1,0 +1,9 @@
+.venv/
+.DS_Store
+__pycache__/
+*.pyc
+.pmidx/
+# NCBI credentials (local only; keep out of git)
+pmid_latex/ncbi_config.py
+ncbi_config.py
+*.docx
